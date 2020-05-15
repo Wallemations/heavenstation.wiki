@@ -20,3 +20,6 @@ A commit is a discrete unit of work, like a unique version of the code. Every ti
 Pulling is the act of updating your local repository to match the remote. Do this constantly, especially before you make changes.
 
 Pushing is when you push your local changes up to the remote repository. This updates the repository on GitHub.
+
+# Player Data
+The repository excludes player data like characters and paintings, so we don't get a ton of conflicts. Ask in the server for the most up-to-date data/ and tmp/ folders.
