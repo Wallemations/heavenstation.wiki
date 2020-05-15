@@ -18,4 +18,5 @@ A commit is a discrete unit of work, like a unique version of the code. Every ti
 
 # Pushing and Pulling
 Pulling is the act of updating your local repository to match the remote. Do this constantly, especially before you make changes.
+
 Pushing is when you push your local changes up to the remote repository. This updates the repository on GitHub.
