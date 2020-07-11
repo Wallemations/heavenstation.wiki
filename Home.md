@@ -33,10 +33,16 @@ If you want to update your branch with work done in other branches, you can use 
 If you want to update the main `artstation` branch with work done in your branch, please first make your branch up to date with `artstation` using the above procedure, then make a Pull Request with the GitHub website. If everything looks like it works, we will confirm the pull request and merge it.
 
 ## Stashing
-If multiple people work on the same branch, you might encounter conflicts. 
+If multiple people work on the same branch, you might encounter conflicts. You can resolve it through merging (described below), or you can do a quick fix with the following commands:
+
+`git stash` - saves your local unstaged changes, leaves you with a clean directory
+`git pull` - pull remote changes
+`git stash pop` - re-applies the changes you made on top of the new code
+
+This re-applies your work without regard for conflicts with new changes. If you're afraid that your changes have broken things, merge instead of doing this. If you've only changed config files, stashing can save you a lot of time.
 
 ## Merging
-When you merge branches, you are likely to encounter a merge conflict. This is what happens when two different changes have altered the same lines of code. Git will insert flags within each file marking where the conflicts are, so all you need to do is open up those files, fix them up, and save the new version. 
+When you merge branches with `git pull origin <branchname>`, you are likely to encounter a merge conflict. This is what happens when two different changes have altered the same lines of code. Git will insert flags within each file marking where the conflicts are, so all you need to do is open up those files, fix them up, and save the new version. 
 
 It can be troublesome to do this manually, so I recommend pulling Sublime Merge out for these. It will list all conflicts and provides an editor with comparisons between each version.
 
